@@ -122,8 +122,6 @@ My articles are listed in the **Selected writings** section on the homepage. The
 #### About page
 The 'About' page provides a glimpse into my study path and experience. By reading this short bio, editors and viewers will get a sense of my personality and intentions as a journalist. I have also added a picture of myself to create a more "real" and approachable feel, as well as show my friendliness.
 
-![Contact page showing a short bio and a picture of myself](https://i.ibb.co/850mY3M/Screenshot-2023-08-28-at-20-14-26.png "Contact page")
-
 #### Contact page
 The 'Contact' page contains an invitation to contact me either by email address or by filling out the form.
 
